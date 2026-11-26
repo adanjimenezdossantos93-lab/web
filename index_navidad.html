@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Donarbustin | Citas y tutoriales</title><style>
+:root{color-scheme:dark;--bg:#081b20;--panel:#102d31;--line:#365257;--text:#f9f5e8;--muted:#b9ceca;--gold:#f4cd82;--green:#7be0b7}*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,sans-serif;color:var(--text);background:radial-gradient(ellipse at 0 0,#21483f,transparent 50%),radial-gradient(ellipse at 100% 0,#54232f,transparent 45%),var(--bg);min-height:100vh}header{max-width:1040px;margin:auto;padding:25px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:2px;color:var(--gold)}.tag{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}main{max-width:1040px;margin:auto;padding:0 24px 42px}.hero{position:relative;overflow:hidden;border:1px solid #788363;border-radius:26px;padding:42px 30px;background:linear-gradient(115deg,#153f35,#102b31 62%,#381f2b);box-shadow:0 16px 60px #0004}.hero:after{content:'❄  ·  ✦  ·  ❄';position:absolute;right:22px;top:15px;color:#d7e6d6;opacity:.35;font-size:24px;pointer-events:none}.lights{height:16px;position:absolute;top:0;left:0;right:0;background:radial-gradient(circle at 8px 5px,#ffce79 0 3px,transparent 5px) 0 0/44px 16px repeat-x;opacity:.9}.eyebrow{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(32px,6vw,58px);line-height:1.02;margin:12px 0 16px;letter-spacing:-2px}h2{font-size:24px;margin:0 0 14px}p{margin:8px 0 16px}.muted,small{color:var(--muted)}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid #6b8579;border-radius:50px;padding:6px 12px;font-size:13px}.layout{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;margin-top:20px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 12px 40px #0002}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.full{grid-column:1/-1}label{display:block;font-weight:650;font-size:14px;margin:0 0 6px}input,select{font:inherit;color:var(--text);background:#0b2127;border:1px solid #52716f;border-radius:9px;width:100%;padding:11px;min-width:0}input:focus,select:focus,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.topic{display:flex;align-items:center;gap:10px;padding:13px;border:1px solid #52716f;border-radius:12px;cursor:pointer;margin:8px 0;background:#0b2428}.topic:has(input:checked){border-color:var(--gold);background:#284237}.topic input,.check input{width:18px;flex-shrink:0;accent-color:#e6bf70}.topic span{font-size:14px}.check{display:flex;align-items:flex-start;gap:10px;font-weight:400}.check input{margin-top:4px}.sep{height:1px;background:var(--line);margin:22px 0}.btn{border:0;border-radius:10px;padding:13px 16px;font:inherit;font-weight:750;cursor:pointer;background:var(--gold);color:#17332c;width:100%}.btn.secondary{background:transparent;border:1px solid #79928b;color:var(--text);margin-top:10px}.btn:hover{filter:brightness(1.1)}.steps{padding-left:20px;color:var(--muted)}.steps li{margin-bottom:11px}.notice{background:#283a32;border:1px solid #738164;border-radius:10px;padding:12px;font-size:13px;margin:12px 0}.legal{font-size:13px;color:var(--muted);padding-left:18px}.legal li{margin:8px 0}.signature{font-family:Georgia,serif;font-style:italic;font-size:24px;min-height:47px;border-bottom:1px dashed #9cafaa;overflow-wrap:anywhere}.status{color:var(--green);font-size:14px}.hide{display:none!important}footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}.printdoc{margin-top:20px}.record{display:grid;grid-template-columns:1fr 1fr;gap:12px}.record div{overflow-wrap:anywhere}.record b{display:block;font-size:12px;color:var(--muted)}@media(max-width:740px){.layout,.fields,.record{grid-template-columns:1fr}.hero{padding:38px 22px}.panel{padding:18px}main{padding:0 15px 24px}header{padding:20px 15px}}@media print{body{background:white;color:#111}header,.hero,.layout,footer,.noprint{display:none!important}main{padding:0;max-width:none}.printdoc{display:block!important;background:white;color:#111;border:0;box-shadow:none;padding:0}.printdoc .muted,.record b,.legal{color:#333}.signature{color:#111;border-color:#555}.printdoc .sep{background:#aaa}.printdoc h2{font-size:24px}}
+
+textarea{font:inherit;color:var(--text);background:#0b2127;border:1px solid #52716f;border-radius:9px;padding:11px;width:100%;resize:vertical}.pad{width:100%;height:auto;aspect-ratio:800/260;background:#fff;border:2px solid #a7b9a8;border-radius:12px;display:block;touch-action:none;cursor:crosshair}.smallbtn{background:transparent;color:var(--gold);border:1px solid #788363;border-radius:8px;padding:7px 14px;margin:8px 12px 8px 0;cursor:pointer}.signature img{display:block;width:100%;max-width:330px;background:#fff;object-fit:contain;max-height:125px}.hero{background-image:radial-gradient(circle at 85% 24%,#ffe2a2aa 0 1px,transparent 2px),radial-gradient(circle at 20% 60%,#e4f9ee88 0 1px,transparent 2px),linear-gradient(115deg,#153f35,#102b31 62%,#381f2b);background-size:67px 83px,91px 67px,auto}.hero:after{content:'❄  ✦  🎄  ✦  ❄'}@media print{.signature img{max-height:95px}.printdoc .eyebrow{color:#333}}
+.blank-sign{min-height:105px;border-bottom:1px solid #81948d}.printdoc .record{align-items:end}@media print{.blank-sign{min-height:100px}.printdoc.hide{display:none!important}.printdoc .record{grid-template-columns:1fr 1fr}.printdoc small{color:#333}.printdoc .legal{font-size:11px}.printdoc .record{font-size:12px}.printdoc .sep{margin:12px 0}.printdoc h3{margin:10px 0}.printdoc{break-inside:avoid}.printdoc .signature img{height:85px;object-fit:contain}}
+
+:root{--panel:#102b30;--line:#35524f;--gold:#f6d28b;--muted:#bcd0ca}body{background:radial-gradient(ellipse at 8% 0,#244a40,transparent 47%),radial-gradient(ellipse at 100% 5%,#4e2935,transparent 42%),#081b20}header{max-width:1120px;padding-top:28px;padding-bottom:28px}main{max-width:1120px}.brand{font-size:19px}.hero{padding:50px 35px 38px}.hero p{max-width:640px}.layout{grid-template-columns:minmax(0,1.8fr) minmax(230px,1fr);gap:24px;margin-top:24px}.panel{padding:28px;border-radius:23px}.layout section>h2{font-size:28px;letter-spacing:-.7px}.layout section>p{margin-bottom:24px}.sectionhead{display:flex;align-items:center;gap:13px;margin:3px 0 17px}.stepnum{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:#233f37;color:var(--gold);border:1px solid #60765e;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums}.sectionhead h3{margin:0;font-size:18px;line-height:1.2;letter-spacing:-.2px}.sectionhead p{font-size:12px;color:var(--muted);margin:4px 0 0;line-height:1.35}.fields{gap:17px}.fields label{margin-bottom:7px}.fields small{display:block;margin-top:6px;font-size:12px}.optional{font-weight:400;color:var(--muted);font-size:12px;margin-left:5px}.input-prefix{position:relative}.input-prefix span{position:absolute;left:14px;top:11px;color:var(--gold);font-weight:700;pointer-events:none}.input-prefix input{padding-left:35px}input,select{padding:13px 12px;border-radius:11px}.topic{padding:15px;transition:background .15s,border-color .15s}.topic:hover{background:#173831}.topic strong{font-size:15px}.topic small{line-height:1.35}.legal{background:#0c2428;border:1px solid #35524f;border-radius:12px;padding:13px 20px 13px 35px}.legal li{padding-left:3px}.sep{margin:27px 0}.example{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#edf2ed;border-radius:12px;color:#243a37;padding:12px 15px;margin:0 0 17px}.example-title{font-weight:750;font-size:14px;display:block}.example small{color:#425d57;font-size:11px;display:block}.example svg{width:42%;max-width:170px;height:60px;flex:none}.pad{border-color:#9eb4ac;max-height:200px;object-fit:contain}.check{background:#0c2428;padding:13px;border-radius:10px;border:1px solid #35524f}.btn{padding:15px 16px;border-radius:12px;box-shadow:0 6px 18px #0002}.btn:disabled{opacity:.6;cursor:not-allowed}.asideicon{display:grid;place-items:center;width:45px;height:45px;border:1px solid #70816c;color:var(--gold);border-radius:14px;margin-bottom:14px;font-size:23px;background:#223d35}.steps li::marker{color:var(--gold);font-weight:bold}aside .notice{background:#1d3731}.status:empty{display:none}.privacy-note{font-size:12px;margin-top:15px;color:var(--muted)}@media(min-width:850px){aside.panel{position:sticky;top:20px}}@media(max-width:740px){.layout{grid-template-columns:1fr;gap:16px}.panel{padding:19px}.hero{padding:40px 22px 30px}header{padding:20px 15px}.example{gap:6px}.sectionhead h3{font-size:17px}.fields{gap:13px}.pad{max-height:none}}.pad{max-height:none;aspect-ratio:800/260;object-fit:fill}</style></head><body><header><div><div class="brand">✦ DONARBUSTIN</div><div class="tag">Citas y tutoriales · Marca Donarbustin</div></div><div class="tag">Edición Navidad 2026 🎄</div></header><main><section class="hero"><div class="lights"></div><div class="eyebrow">Especial de Navidad</div><h1>Donarbustin.<br/>Tu próxima cita.</h1><p class="muted">Solicita tu cita, elige el tutorial que te interesa y selecciona un horario. Te responderemos por correo cuando se revise tu solicitud.</p><div class="chips"><span class="chip">16:00 – 18:00</span><span class="chip">Cita pendiente de confirmación</span><span class="chip">Aceptación de condiciones</span></div></section><div class="layout"><section class="panel"><h2>Solicitar una cita</h2><p class="muted">Completa los cinco apartados y envía tu solicitud. Los campos con * son obligatorios.</p><form action="https://formspree.io/f/xqpqjwyd" id="form" method="POST"><input id="acceptedText" name="Condiciones aceptadas" type="hidden"/><div class="sectionhead"><span class="stepnum">01</span><div><h3>Datos personales</h3><p>Indica tus propios datos de contacto.</p></div></div><div class="fields"><div><label for="nombre">Nombre *</label><input autocomplete="given-name" id="nombre" maxlength="60" name="Nombre" placeholder="Ej. Alex" required=""/></div><div><label for="apellido">Apellidos (opcional)</label><input autocomplete="family-name" id="apellido" maxlength="80" name="Apellidos" placeholder="Ej. García López"/></div><div class="full"><label for="email">Correo electrónico *</label><input autocomplete="email" id="email" maxlength="120" name="email" placeholder="ejemplo@example.com" required="" type="email"/><small>Introduce tu propio correo de contacto para recibir una respuesta.</small></div><div class="full"><label for="tiktok">Usuario de TikTok <span class="optional">Opcional</span></label><div class="input-prefix"><span aria-hidden="true">@</span><input autocapitalize="none" autocomplete="off" id="tiktok" maxlength="25" name="TikTok" pattern="@?[A-Za-z0-9_.]{1,24}" placeholder="tuusuario" spellcheck="false" title="Escribe tu usuario con o sin @."/></div><small>Solo tu nombre de usuario, sin contraseña.</small></div></div><div class="sep"></div><div class="sectionhead"><span class="stepnum">02</span><div><h3>Elige tu tutorial *</h3><p>Selecciona una opción.</p></div></div><label class="topic"><input name="Tutorial" required="" type="radio" value="Cómo conseguir GTA 6 en PC (información oficial)"/><span><strong>Cómo conseguir GTA 6 en PC</strong><br/><small>Información pública sobre anuncios y requisitos de la versión para PC.</small></span></label><label class="topic"><input name="Tutorial" required="" type="radio" value="Privacidad de mis propios datos"/><span><strong>Privacidad de mis propios datos</strong><br/><small>Cómo proteger la información personal propia en Internet.</small></span></label><label class="topic"><input name="Tutorial" required="" type="radio" value="OMTV — seguridad y privacidad"/><span><strong>OMTV — seguridad y privacidad</strong><br/><small>Información preventiva sobre riesgos de los chats de vídeo, protección de datos y cómo pedir ayuda.</small></span></label><div class="sep"></div><div class="sectionhead"><span class="stepnum">03</span><div><h3>Fecha y hora</h3><p>Escoge el horario que mejor te venga.</p></div></div><div class="fields"><div><label for="fecha">Fecha preferida *</label><input id="fecha" name="Fecha" required="" type="date"/></div><div><label for="hora">Hora preferida *</label><select id="hora" name="Hora" required=""><option value="">Selecciona una hora</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option></select></div></div><div class="notice">Los horarios son orientativos. La cita no queda confirmada hasta que el responsable la acepte.</div><div class="sep"></div><div class="sectionhead"><span class="stepnum">04</span><div><h3>Condiciones de Donarbustin</h3><p>Revisa las normas de la solicitud.</p></div></div><p class="muted">Lee estas reglas antes de aceptar. La solicitud no constituye una reserva confirmada.</p><ol class="legal" id="conditions"><li>Respeto mutuo: no se admiten insultos, amenazas, acoso ni peleas.</li><li>Los tutoriales se limitan a actividades legítimas, educativas y autorizadas.</li><li>No se permiten accesos a cuentas ajenas ni búsquedas o divulgaciones de datos privados sin consentimiento.</li><li>El responsable puede cancelar o modificar la cita por falta de disponibilidad o incumplimiento de las normas.</li><li>La solicitud no garantiza un resultado ni elimina las responsabilidades legales de ninguna parte.</li><li>No se aceptan fraudes, descargas no autorizadas, suplantaciones ni intentos de obtener contraseñas.</li><li>La cita se podrá cancelar sin penalización por falta de disponibilidad; no se garantiza ningún resultado.</li><li>La aceptación de estas condiciones se registra mediante la casilla de conformidad. La firma dibujada es opcional y se conserva únicamente en la copia local.</li><li>Usa solo tus propios datos. Formspree recibirá los datos de contacto y la aceptación para gestionar la solicitud. El dibujo de firma no se envía; solo se incluye en la copia descargada en tu dispositivo. No incluyas DNI, domicilio, teléfono ni contraseñas. Si eres menor, pide a tu madre, padre o tutor que gestione la solicitud.</li></ol><div class="sep"></div><div class="sectionhead"><span class="stepnum">05</span><div><h3>Firma y aceptación</h3><p>Completa el último paso para enviar tu solicitud.</p></div></div><div class="example"><div><span class="example-title">Ejemplo de firma</span><small>Solo una muestra ficticia; no la copies.</small></div><svg aria-label="Ejemplo ficticio de trazo de firma" role="img" viewbox="0 0 220 72"><path d="M10 48 C30 20 44 4 44 16 S16 58 29 54 C39 52 55 27 58 33 S51 48 59 47 S77 24 81 33 S70 56 82 47 C93 41 100 23 104 31 S96 49 110 45 S135 26 137 33 S129 47 140 43 L164 33 L153 47 L192 36 M22 62 Q102 47 206 51" fill="none" stroke="#243a4b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"></path></svg></div><label for="firma">Firma del solicitante (opcional, copia local)</label><p class="muted">Si lo deseas, dibuja tu firma para el documento imprimible. Se incluirá en la copia A4 descargada en tu dispositivo. No se envía por Internet.</p><canvas aria-label="Dibuja tu firma" class="pad" height="260" id="firma" width="800"></canvas><button class="smallbtn" id="clear1" type="button">Borrar firma</button><small>Firma con el dedo, lápiz táctil o ratón.</small><label class="check" style="margin-top:13px"><input id="accept" name="Aceptación" required="" type="checkbox" value="Sí, he leído y acepto las condiciones"/><span>He leído y acepto las condiciones.</span></label><button class="btn" disabled="" id="send" style="margin-top:14px" type="submit">Enviar formulario</button><button class="btn secondary" id="downloadCopy" type="button">Descargar documento A4 navideño</button><small><span id="modeNotice">Las solicitudes se gestionan mediante Formspree.</span></small><p class="status" id="status" role="status"></p></form></section><aside class="panel"><div aria-hidden="true" class="asideicon">✦</div><div class="eyebrow">Así funciona</div><h2>Tu solicitud</h2><ol class="steps"><li>Elige el tutorial y tu horario.</li><li>Completa los campos y acepta las condiciones.</li><li>Pulsa Enviar formulario. Se mostrará el resultado del envío.</li><li>El responsable recibe tu formulario y revisa la solicitud.</li></ol><div class="sep"></div><h2>Horario habitual</h2><p style="font-size:27px;color:var(--gold);font-weight:800">16:00 – 18:00</p><p class="muted">Sujeto a disponibilidad.</p><div class="notice"><span id="serviceNotice">La cita queda pendiente de confirmación.</span></div></aside></div></main><footer>DONARBUSTIN · 2026 · Citas y tutoriales</footer><script>const $=id=>document.getElementById(id);
+function signaturePad(id,clearId){
+ const canvas=$(id),ctx=canvas.getContext('2d');let active=null,ink=false,last=null;
+ ctx.strokeStyle='#17283a';ctx.fillStyle='#17283a';ctx.lineWidth=4;ctx.lineJoin='round';ctx.lineCap='round';
+ const pos=e=>{const r=canvas.getBoundingClientRect(), l=canvas.clientLeft,t=canvas.clientTop;return [(e.clientX-r.left-l)*canvas.width/canvas.clientWidth,(e.clientY-r.top-t)*canvas.height/canvas.clientHeight]};
+ canvas.addEventListener('pointerdown',e=>{if(active!==null||e.button!==0)return;e.preventDefault();active=e.pointerId;canvas.setPointerCapture(active);last=pos(e);ctx.beginPath();ctx.arc(last[0],last[1],2,0,2*Math.PI);ctx.fill();ink=true;});
+ canvas.addEventListener('pointermove',e=>{if(e.pointerId!==active)return;const next=pos(e);ctx.beginPath();ctx.moveTo(...last);ctx.lineTo(...next);ctx.stroke();last=next;});
+ const end=e=>{if(e.pointerId===active){active=null;last=null}};
+ ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>canvas.addEventListener(ev,end));
+ function clear(){ctx.clearRect(0,0,canvas.width,canvas.height);ink=false;active=null;last=null;}
+ $(clearId).addEventListener('click',clear);
+ return {clear,hasInk:()=>ink,uri:()=>canvas.toDataURL('image/png')};
+}
+const client=signaturePad('firma','clear1');
+
+// Pega aquí el endpoint público de Formspree, no una contraseña ni una clave privada.
+const FORM_ENDPOINT = 'https://formspree.io/f/xqpqjwyd';
+const configured = /^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(FORM_ENDPOINT);
+const form=$('form'), send=$('send'), status=$('status');
+const today=new Date();$('fecha').min=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');
+function report(message,ok=false){status.textContent=message;status.style.color=ok?'#7be0b7':'#f6d28b';}
+if(configured){form.action=FORM_ENDPOINT;send.disabled=false;$('modeNotice').textContent='Las solicitudes se reciben en el panel de Formspree y por aviso de correo según la configuración del responsable.';}
+else{report('Recepción pendiente de conexión. No introduzcas datos reales todavía.');}
+function values(){const t=$('tiktok').value.trim().replace(/^@/,'');return [['Nombre',$('nombre').value.trim()],['Apellidos',$('apellido').value.trim()],['Correo electrónico',$('email').value],['TikTok',t?'@'+t:'No indicado'],['Tutorial',document.querySelector('input[name=Tutorial]:checked').value],['Fecha',$('fecha').value],['Hora',$('hora').value],['Aceptación','Sí, he leído y acepto las condiciones'],['Estado','Pendiente de confirmación']];}
+function valid(){if(!form.reportValidity())return false;if(!$('nombre').value.trim()){report('Escribe tu nombre o alias.');$('nombre').focus();return false;}return true;}
+$('downloadCopy').addEventListener('click',async()=>{if(!valid())return;try{const file=await printableFile(values());const url=URL.createObjectURL(file);const a=document.createElement('a');a.href=url;a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch{report('No se pudo preparar la copia.');}});
+form.addEventListener('submit',async e=>{
+ e.preventDefault();if(!configured||!valid())return;
+ send.disabled=true;report('Enviando solicitud…');
+ try{
+ $('acceptedText').value=Array.from($('conditions').children).map((x,i)=>(i+1)+'. '+x.textContent).join('\n');
+ const data=new FormData(form);data.set('Nombre',$('nombre').value.trim());data.set('TikTok',$('tiktok').value.trim());data.set('Estado','Pendiente de confirmación');data.set('subject','Donarbustin - Nueva solicitud de cita');
+ const res=await fetch(FORM_ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}});
+ if(!res.ok){report('No se ha confirmado el envío. Revisa la conexión o contacta con el responsable. Código '+res.status+'.');return;}
+ const result=await res.json();if(result.ok!==true){report('El servicio no confirmó la recepción. No se han borrado tus datos.');return;}
+ report('✓ Solicitud recibida por Formspree. La cita queda pendiente de confirmación. Puedes descargar tu copia. No se confirma la entrega del aviso por correo.',true);
+ }catch(err){report('No se ha podido confirmar el envío. Revisa tu conexión antes de volver a intentarlo.');}
+ finally{send.disabled=false;}
+});
+async function printableFile(vals){
+ const c=document.createElement('canvas');c.width=1240;c.height=1754;
+ const x=c.getContext('2d');
+ const tutorial=(document.querySelector('input[name=Tutorial]:checked')?.value||'Formulario general').toUpperCase();
+ const brand = tutorial.includes('GTA 6') ? 'DONARBUSTIN INFORMÁTICO · GTA 6' : tutorial.includes('OMTV') ? 'DONARBUSTIN · OMTV' : tutorial.includes('PRIVACIDAD') ? 'DONARBUSTIN · PRIVACIDAD' : 'DONARBUSTIN · FORMULARIO';
+ const folio='DB-'+Date.now().toString().slice(-8);
+ function roundRect(x0,y0,w0,h0,r,fill,stroke){
+  x.beginPath();x.moveTo(x0+r,y0);x.arcTo(x0+w0,y0,x0+w0,y0+h0,r);x.arcTo(x0+w0,y0+h0,x0,y0+h0,r);x.arcTo(x0,y0+h0,x0,y0,r);x.arcTo(x0,y0,x0+w0,y0,r);x.closePath();if(fill)x.fill();if(stroke)x.stroke();
+ }
+ function draw(scale){
+  x.setTransform(1,0,0,1,0,0);
+  const bg=x.createLinearGradient(0,0,c.width,c.height);
+  bg.addColorStop(0,'#f8fbf7');bg.addColorStop(.58,'#edf6f1');bg.addColorStop(1,'#fdf7ea');
+  x.fillStyle=bg;x.fillRect(0,0,c.width,c.height);
+  const top=x.createLinearGradient(0,0,c.width,0);
+  top.addColorStop(0,'#133d35');top.addColorStop(.5,'#1d5647');top.addColorStop(1,'#5b2430');
+  x.fillStyle=top;x.fillRect(0,0,c.width,220);
+  x.fillStyle='rgba(255,255,255,.16)';
+  for(let i=0;i<28;i++){ const px=25+i*43; x.beginPath();x.arc(px,38+(i%2?3:0),6,0,Math.PI*2);x.fill(); }
+  x.fillStyle='#fff7df';x.font='bold 30px Arial';x.fillText('✦ DONARBUSTIN',72,78);
+  x.font='bold 48px Arial';x.fillText('Documento de solicitud y aceptación',72,140);
+  x.font='22px Arial';x.fillStyle='#dfeee8';x.fillText('Edición Navidad 2026 · copia imprimible',72,180);
+  x.textAlign='right';
+  x.font='bold 20px Arial';x.fillStyle='#f7d58f';x.fillText(brand,1160,82);
+  x.font='18px Arial';x.fillStyle='#fff';x.fillText('Referencia: '+folio,1160,116);x.fillText('Pendiente de confirmación',1160,146);
+  x.textAlign='left';
+  x.font='34px Arial';x.fillStyle='rgba(36,71,60,.16)';x.fillText('❄',1120,265);x.fillText('✦',92,262);x.fillText('🎄',1040,1635);x.fillText('❄',120,1620);
+  x.strokeStyle='rgba(38,89,73,.2)';x.lineWidth=2;x.strokeRect(42,42,c.width-84,c.height-84);
+  x.strokeStyle='rgba(110,77,37,.35)';x.lineWidth=1.4;x.strokeRect(58,58,c.width-116,c.height-116);
+  x.setTransform(scale,0,0,scale,88,260);
+  const w=1064/scale;let y=0;
+  function line(text,size=24,bold=false,color='#233530',indent=0,maxWidth=w-indent){
+   x.font=(bold?'bold ':'')+size+'px Arial';x.fillStyle=color;
+   let remaining=String(text).trim();
+   if(!remaining){y+=size*1.28;return;}
+   while(remaining.length){let n=remaining.length;while(n>1&&x.measureText(remaining.slice(0,n)).width>maxWidth)n--;if(n<remaining.length){const space=remaining.lastIndexOf(' ',n);if(space>0)n=space;}const part=remaining.slice(0,n);y+=size*1.28;x.fillText(part,indent,y);remaining=remaining.slice(n).trimStart();}
+  }
+  function chip(text,left,top,width,height,fill='#edf4ef',stroke='#8aa294',color='#234037'){
+   x.setTransform(1,0,0,1,88*scale+left*scale,260*scale+top*scale);
+   x.fillStyle=fill;x.strokeStyle=stroke;x.lineWidth=1.2;roundRect(0,0,width*scale,height*scale,12*scale,true,true);
+   x.fillStyle=color;x.font='bold '+(16*scale)+'px Arial';x.fillText(text,16*scale,22*scale);
+   x.setTransform(scale,0,0,scale,88,260);
+  }
+  chip('Marca: Donarbustin',0,2,255,36,'#f7eedf','#d1b170','#574018');
+  chip('Fondo navideño',272,2,215,36,'#eaf5ef','#86a596','#26453b');
+  chip('Solicitud imprimible',504,2,250,36,'#eef1fb','#91a0c0','#2d405d');
+  y=58;
+  line('Formulario de solicitud y aceptación de condiciones',31,true,'#18362e');
+  line('Documento preparado para imprimir y archivar. Incluye la firma del solicitante dibujada en la web y un espacio para la firma de Donarbustin.',19,false,'#516661');
+  y+=8;
+  x.fillStyle='#ffffff';x.strokeStyle='#b9cabf';x.lineWidth=1.2;roundRect(0,y,w,180,16,true,true);
+  x.fillStyle='#29433b';x.font='bold 21px Arial';x.fillText('Datos principales',20,y+30);
+  const dataPairs=[
+    ['Fecha del documento',new Date().toLocaleString('es-ES')],
+    ['N.º de solicitud',folio],
+    ['Marca',brand],
+    ['Estado','Pendiente de confirmación'],
+    ['Nombre',$('nombre').value.trim()||'—'],
+    ['Apellidos',$('apellido').value.trim()||'No indicado'],
+    ['Correo electrónico',$('email').value.trim()||'—'],
+    ['TikTok',($('tiktok').value.trim()?('@'+$('tiktok').value.trim().replace(/^@/,'')):'No indicado')],
+    ['Tutorial solicitado',document.querySelector('input[name=Tutorial]:checked')?.value||'—'],
+    ['Fecha preferida',$('fecha').value||'—'],
+    ['Hora preferida',$('hora').value||'—']
+  ];
+  const colx=[20,w/2+16], baseY=y+58;
+  x.font='bold 16px Arial';
+  for(let i=0;i<dataPairs.length;i++){
+   const [k,v]=dataPairs[i]; const col=i%2, ry=baseY+Math.floor(i/2)*36;
+   x.fillStyle='#677c75';x.fillText(k+':',colx[col],ry);
+   x.fillStyle='#1c302c';x.font='16px Arial';
+   const val=String(v); let txt=val; if(x.measureText(txt).width>w/2-190){ while(txt.length>3&&x.measureText(txt+'…').width>w/2-190) txt=txt.slice(0,-1); txt=txt+'…'; }
+   x.fillText(txt,colx[col]+145,ry);x.font='bold 16px Arial';
+  }
+  y+=204;
+  x.fillStyle='#fff';x.strokeStyle='#b9cabf';roundRect(0,y,w,405,16,true,true);
+  x.fillStyle='#29433b';x.font='bold 21px Arial';x.fillText('Condiciones aceptadas',20,y+30);
+  let localY=y+58;
+  Array.from($('conditions').children).forEach((el,i)=>{ const text=(i+1)+'. '+el.textContent; const prevY=y; y=localY-30; line(text,17,false,'#273833',26,w-44); localY=y+10; y=prevY; });
+  y+=425;
+  x.fillStyle='#fbf7e7';x.strokeStyle='#d8c28a';roundRect(0,y,w,92,16,true,true);
+  x.fillStyle='#5e4a21';x.font='bold 20px Arial';x.fillText('Aviso',20,y+30);
+  y+=6;
+  line('La solicitud no equivale a una cita confirmada. Este documento sirve como justificante interno de la solicitud y de la aceptación de condiciones.',17,false,'#5d532c',20,w-40);
+  y+=96;
+  const half=(w-34)/2;
+  x.fillStyle='#ffffff';x.strokeStyle='#b9cabf';roundRect(0,y,half,235,16,true,true);roundRect(half+34,y,half,235,16,true,true);
+  x.fillStyle='#29433b';x.font='bold 22px Arial';x.fillText('Firma del solicitante',20,y+32);x.fillText('Firma de Donarbustin',half+54,y+32);
+  x.font='16px Arial';x.fillStyle='#5d726b';x.fillText('Realizada en el formulario web',20,y+58);x.fillText('Para firmar manualmente o añadir sello',half+54,y+58);
+  x.strokeStyle='#6d837c';x.lineWidth=1.2;x.beginPath();x.moveTo(18,y+176);x.lineTo(half-18,y+176);x.stroke();x.beginPath();x.moveTo(half+52,y+176);x.lineTo(w-18,y+176);x.stroke();
+  x.fillStyle='#71867f';x.font='15px Arial';x.fillText('Nombre y firma del solicitante',20,y+200);x.fillText('Nombre y firma de Donarbustin',half+54,y+200);
+  if(client.hasInk()){ const sw=Math.min(half-34,360), sh=sw*260/800; x.drawImage($('firma'),18,y+76,sw,sh); }
+  else { x.fillStyle='#9aa9a3';x.font='italic 16px Arial';x.fillText('Sin firma dibujada',20,y+110); }
+  y+=262;
+  x.fillStyle='#eaf3ee';x.strokeStyle='#b9cabf';roundRect(0,y,w,78,16,true,true);
+  x.fillStyle='#355146';x.font='bold 18px Arial';x.fillText('DONARBUSTIN · Citas y tutoriales · Edición Navidad 2026',20,y+30);
+  x.font='16px Arial';x.fillStyle='#5d726b';x.fillText('Documento generado automáticamente desde la web.',20,y+56);
+  return (y+100)*scale+260;
+ }
+ let scale=1;while(draw(scale)>1665&&scale>0.64)scale-=0.04;
+ if(draw(scale)>1665)throw new Error('Documento demasiado largo');
+ const blob=await new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(new Error('PNG')),'image/png'));
+ return new File([blob],'Donarbustin-documento-navidad-A4.png',{type:'image/png'});
+}</script></body></html>
